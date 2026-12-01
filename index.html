@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ward Board – Hospital Bed Management</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div><h1>Ward Board</h1><p>Hospital bed management · live floor plan, stays and reports</p></div>
+<nav><button id="t-plan" class="on">Floor plan</button><button id="t-rep">Report</button></nav></header>
+<main>
+<div class="stats" id="stats"></div>
+<section id="plan"><div class="legend"><span><i style="background:var(--av)"></i>Available</span><span><i style="background:var(--rs)"></i>Reserved</span><span><i style="background:var(--oc)"></i>Occupied</span><span><i style="background:var(--cl)"></i>Cleaning</span><span>Dashed outline = past expected discharge</span></div><div id="wards"></div></section>
+<section id="rep" class="hide"></section>
+</main>
+<div id="ov" class="ov hide"><div class="md" id="md" role="dialog" aria-modal="true"></div></div>
+<script src="app.js"></script></body></html>
